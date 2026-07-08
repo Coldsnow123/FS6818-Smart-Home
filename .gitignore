@@ -1,0 +1,45 @@
+# Build artifacts
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+Makefile
+*.pro.user
+*.stash
+build-*/
+
+# Binaries
+*.exe
+*.out
+*.app
+smart_home
+ctrl_dev
+wake_engine
+hwtest
+sensmon
+adc_correct
+iotest
+recording
+asrmain
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Temp files
+*.tmp
+*.log
+/tmp/
